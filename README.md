@@ -1,11 +1,12 @@
 <h1 align="center">Hi 👋, I'm Himanshu Dixit</h1>
 <h3 align="center">🚀 AI Engineer (RAG/LLMs) | Python Developer</h3>
+<p align="center">🔥 Building real-world AI systems using RAG, LLMs & LangChain</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/himanshu-dixit-7907208a">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
   </a>
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:Hmnsdixit@gmail..com">
     <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail">
   </a>
 </p>
